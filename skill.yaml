@@ -1,0 +1,5 @@
+name: video_fsrcnn_upscale
+title: Video FSRCNN Upscale
+description: CPU-friendly video super-resolution and polishing CLI/workflow using OpenCV FSRCNN oversampling and Lanczos downscaling, with metadata probing and black-frame verification.
+category: Media
+include_in_prompt: false
